@@ -1,0 +1,11 @@
+{
+  "name": "med-supply-saas",
+  "private": true,
+  "packageManager": "pnpm@9",
+  "scripts": {
+    "dev:web": "pnpm -C apps/web dev",
+    "dev:api": "powershell -ExecutionPolicy Bypass -File apps/api/dev.ps1",
+    "lint:web": "pnpm -C apps/web lint",
+    "test:api": "powershell -ExecutionPolicy Bypass -File apps/api/test.ps1"
+  }
+}
